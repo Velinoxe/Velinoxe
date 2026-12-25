@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Velinoxe, la galerie photo et vidéo pour adultes sur Windows. Explore des sélections par thème et retrouve tes collections, même hors ligne.">
+  <meta name="color-scheme" content="dark">
+  <title>Données sur le PC — Velinoxe</title>
+  <link rel="icon" href="assets/velinoxe.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/config.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="index.html"><img src="assets/velinoxe.png" width="38" height="38" alt="">Velinoxe</a>
+      <nav aria-label="Navigation principale" id="navigation"><a href="index.html">Accueil</a><a href="boutique.html">Boutique</a><a href="dev-log.html">Dev-log</a><a href="support.html">Support</a></nav>
+      <a class="button small" href="telechargement.html">Télécharger <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <main id="contenu">
+    <section class="legal section" aria-labelledby="titre-juridique">
+      <div class="wrap legal-inner">
+        <h1 id="titre-juridique">Données sur le PC</h1>
+        <h3>Ce que Velinoxe conserve</h3><p>Dans <code>%LOCALAPPDATA%\Velinoxe</code>, la galerie garde la bibliothèque, les catégories sélectionnées, les favoris, les collections, le journal des mises à jour et les médias chiffrés téléchargés. Le PIN est conservé sous forme de vérificateur dans <code>pin.dat</code>. Les téléchargements interrompus peuvent également occuper de la place.</p>
+          <h3>Après désinstallation</h3><p>Le désinstalleur laisse ces données sur le PC. Pour les effacer, ferme Velinoxe, désinstalle-le depuis les paramètres de Windows, puis ouvre <code>%LOCALAPPDATA%</code> dans l’Explorateur et supprime le dossier <code>Velinoxe</code>. Cela efface aussi le PIN, les favoris et les collections. Si tu as conservé un installateur dans Téléchargements, retire cette copie séparément. Le contenu copié dans le presse-papiers est géré par Windows.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="index.html"><img src="assets/velinoxe.png" width="30" height="30" alt="">Velinoxe</a>
+    <nav aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="conditions.html">Conditions d’utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="donnees-pc.html" aria-current="page">Données sur le PC</a></nav>
+    <button id="reset-age" class="text-button" type="button" hidden>Réinitialiser mon choix 18+</button>
+  </footer>
+  
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Velinoxe, la galerie photo et vidéo pour adultes sur Windows. Explore des sélections par thème et retrouve tes collections, même hors ligne.">
+  <meta name="color-scheme" content="dark">
+  <title>Support — Velinoxe</title>
+  <link rel="icon" href="assets/velinoxe.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/config.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="index.html"><img src="assets/velinoxe.png" width="38" height="38" alt="">Velinoxe</a>
+      <nav aria-label="Navigation principale" id="navigation"><a href="index.html">Accueil</a><a href="boutique.html">Boutique</a><a href="dev-log.html">Dev-log</a><a href="support.html" aria-current="page">Support</a></nav>
+      <a class="button small" href="telechargement.html">Télécharger <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <main id="contenu">
+    <section class="wrap access" id="access" aria-labelledby="access-title">
+      <h1 id="access-title">Un espace réservé aux adultes</h1>
+      <p>La présentation est réservée aux personnes de 18 ans et plus. Les informations légales restent accessibles.</p>
+      <p id="access-status" role="status"></p>
+      <button class="button primary" id="open-gate" type="button" hidden>Confirmer ma majorité</button>
+      <noscript><p>Active JavaScript pour ouvrir la présentation et confirmer ta majorité.</p></noscript>
+      <p><a href="confidentialite.html">Confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a></p>
+    </section>
+    <div id="presentation" hidden>
+      <section class="wrap section" id="support">
+        <div class="panel download"><div><p class="eyebrow">Support</p><h1>Besoin d’aide ?</h1><p>Pour signaler un média, utilise le clic droit dans la galerie. Tu peux sélectionner un motif, ajouter une précision et copier le signalement à transmettre au support.</p><p id="support-status">Le lien vers le support sera ajouté ici dès son ouverture.</p></div><a id="support-link" class="button primary" rel="noreferrer" hidden>Ouvrir le support ↗</a></div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="index.html"><img src="assets/velinoxe.png" width="30" height="30" alt="">Velinoxe</a>
+    <nav aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="conditions.html">Conditions d’utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="donnees-pc.html">Données sur le PC</a></nav>
+    <button id="reset-age" class="text-button" type="button" hidden>Réinitialiser mon choix 18+</button>
+  </footer>
+  <dialog id="age-dialog" aria-labelledby="age-title" aria-describedby="age-description">
+    <div class="gate">
+      <img src="assets/velinoxe.png" width="58" height="58" alt="">
+      <p class="eyebrow">Velinoxe · 18+</p>
+      <h2 id="age-title">As-tu 18 ans ou plus ?</h2>
+      <p id="age-description">Ce site présente une galerie pour adultes. Ton choix est mémorisé pour la session de cet onglet.</p>
+      <div class="actions"><button id="accept-age" class="button primary" type="button">J’ai 18 ans ou plus</button><button id="decline-age" class="button" type="button">Quitter</button></div>
+      <p class="fine"><a href="confidentialite.html">Confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+  </dialog>
+</body>
+</html>
